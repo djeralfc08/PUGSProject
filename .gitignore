@@ -1,0 +1,104 @@
+## OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+## Visual Studio / Rider
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+.idea/
+*.DotSettings.user
+
+## Build results (.NET)
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+artifacts/
+publish/
+*.dll
+*.exe
+*.pdb
+*.cache
+project.lock.json
+project.fragment.lock.json
+
+## NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+
+## Test / coverage
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+TestResults/
+
+## ASP.NET / user secrets
+**/appsettings.*.local.json
+**/secrets.json
+*.pfx
+*.publishsettings
+
+## Entity Framework (optional local scratch)
+*.db
+*.db-shm
+*.db-wal
+*.mdf
+*.ldf
+
+## Service Fabric
+pkg/
+*.sfpkg
+ApplicationParameters/Local.1Node.xml
+ApplicationParameters/Local.5Node.xml
+PublishProfiles/
+
+## React / Node (frontend)
+node_modules/
+dist/
+build/
+.npm
+.eslintcache
+*.tsbuildinfo
+.parcel-cache/
+.vite/
+coverage/
+
+## Environment variables (API URLs, secrets)
+.env
+.env.*
+!.env.example
+
+## JetBrains / VS Code (optional local editor)
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.example
+
+## Cursor (local workspace)
+.cursor/
+
+## Misc
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
